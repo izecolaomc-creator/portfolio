@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Portfolio</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body { 
+            font-family: 'Inter', sans-serif; 
+            color: #130f0f; 
+            scroll-behavior: smooth; 
+            position: relative;
+        }
+      
+        .navbar-nav {
+            width: 100%;
+            justify-content: center;
+        }
+        .nav-link {
+            color: #2329d3 !important; 
+            font-weight: 500;
+            transition: 0.3s;
+            padding: 10px 15px !important;
+        }
+       
+        .nav-link.active {
+            color: #1d9440 !important;
+            font-weight: 700;
+            border-bottom: 2px solid #d02828;
+        }
+        .hero { 
+            padding: 100px 0; 
+            text-align: center; 
+            background: linear-gradient(to bottom, #ab6d97, #fff); 
+            min-height: 80vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+        .profile-img { 
+            width: 150px; height: 150px; 
+            border-radius: 50%; object-fit: cover; 
+            margin-bottom: 20px; border: 5px solid #a47a5c;
+            box-shadow: 0 4px 15px rgba(60, 26, 127, 0.1);
+        }
+        .skill-tag { 
+            display: inline-block; padding: 8px 20px; margin: 5px; 
+            border: 1px solid #726a2d; border-radius: 12px; 
+            font-size: 14px; color: #0d0e0c; transition: 0.3s;
+        }
+        .skill-tag:hover { background: #ce0e0e; color: #ffffff; }
+        .timeline-item { border-left: 2px solid #35158e; padding-left: 30px; position: relative; padding-bottom: 30px; }
+        .timeline-item::before { 
+            content: ''; position: absolute; left: -9px; top: 0; 
+            width: 16px; height: 16px; background: rgb(202, 104, 23); border: 2px solid #ce1010; border-radius: 50%; 
+        }
+        section { padding: 80px 0; }
+    </style>
+</head>  
+<body data-bs-spy="scroll" data-bs-target="#navbar-main" data-bs-offset="70">
+
+    <nav id="navbar-main" class="navbar navbar-expand-lg navbar-light sticky-top bg-white py-3 shadow-sm">
+        <div class="container">
+            <div class="navbar-nav d-flex flex-row gap-2">
+                <a class="nav-link" href="#home">Home</a>
+                <a class="nav-link" href="#about">About</a>
+                <a class="nav-link" href="#skills">Skills</a>
+                <a class="nav-link" href="#experience">Experience</a>
+                <a class="nav-link" href="#contact">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <section id="home" class="hero container">
+        <img src="images/photo_2026-01-11_23-07-40.jpg" alt="Profile" class="profile-img">
+        <h1 class="fw-bold">Hi, I'm Kiem Sinuot</h1>
+        <p class="lead text-muted mx-auto" style="max-width: 600px;">
+            As a student who is studying and practicing web development, I want to gain experience for myself and gain life lessons that I can use in my work.
+        </p>
+    </section>
+
+    <section id="about" class="container">
+        <h2 class="text-center mb-5">About Me</h2>
+        <div class="row align-items-center">
+            <div class="col-md-6 mb-4 text-center">
+                <img src="photo_2026-01-12_10-11-33.jpg" class="img-fluid rounded-4 shadow-sm" alt="Working" style="max-height: 400px;">
+            </div>
+            <div class="col-md-6">
+                <p class="text-muted">
+                I used to work in a team at the Royal University of Phnom Penh in my first and third years. Now that I'm in my third year, I'm interested in the Web subject. I've been researching more about it.
+                </p>
+            </div>
+        </div>
+    </section>
+<section id="skills" class="bg-light">
+        <div class="container text-center">
+            <h2 class="mb-5">Skills</h2>
+            <div class="d-flex flex-wrap justify-content-center">
+                <div class="skill-tag">HTML</div>
+                <div class="skill-tag">CSS</div>
+                <div class="skill-tag">JavaScript</div>
+                <div class="skill-tag">React</div>
+                <div class="skill-tag">Next.js</div>
+                <div class="skill-tag">TailwindCSS</div>
+                <div class="skill-tag">Docker</div>
+                <div class="skill-tag">C++,C</div>
+                <div class="skill-tag">Database</div>
+                <div class="skill-tag">Spring Boot</div>
+                <div class="skill-tag">Java</div>
+                <div class="skill-tag">C#</div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="experience" class="container">
+        <h2 class="text-center mb-5">My Experience</h2>
+        <div class="mx-auto" style="max-width: 700px;">
+            <div class="timeline-item">
+                <h4>Teamwork</h4>
+                <p class="text-primary mb-1"></p>
+                <p class="small text-muted">Year1&Year2</p>
+                <p class="text-muted"> During my first year of study, I gained a lot of experience about the people around me 
+                    and my teammates.I always try to understand the lessons the teacher teaches and the assignments given because
+                     I am a student from a rural area with poor knowledge.
+                    Topics that the teacher assigns to groups include:Khmer wedding traditions   ,Student.Java(mysqlform)....</p>
+            </div>
+            <div class="timeline-item">
+                <h4>Part time Work</h4>
+                <p class="small text-muted">march to june(2024)</p>
+                <p class="text-muted">I worked in a casual sportswear store.After I left there, I worked as a janitor at RUPP School for two shifts, 
+                    the afternoon shift and the night shift,
+                     until now. Between 1 and 7, I worked as a computer salesman at an IBM store.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="container text-center">
+        <h2 class="mb-3">Contact Me</h2>
+       <p class="text-muted">
+        Feel free to reach out to me at 
+        <a href="mailto:izecolaomc@gmail.com" class="text-decoration-none text-dark border-bottom">izecolaomc@gmail.com</a></p>
+        <Form class="mx-auto mt-4" style="max-width: 500px;">
+            <input type="email" class="form-control mb-3" placeholder="Your email">
+            <textarea name="Message"class="form-control mb-3" rows="4" placeholder="Your message"></textarea>
+            <button type="Submit"class="btn btn-dark w-100 py-2">Send Message</button>
+        </Form>
+    </section>
+
+    <footer class="py-4 text-center border-top">
+        <p class="small text-muted">© 2026 Kiem Siuot. All rights reserved.</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
